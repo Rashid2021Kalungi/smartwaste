@@ -1,0 +1,22 @@
+
+### Create User
+POST http://localhost:3000/user
+Content-Type: application/json
+
+{
+    "email": "sumontasaha@gmail.com",
+    "password": 2000,
+    "name": "Sumonta Saha",
+    "phone": "01711111111",
+    "role": "System Admin"
+}
+
+
+### Get User
+GET http://localhost:3000/user
+
+### Get User By Id
+GET http://localhost:3000/user/:userId
+
+### Delete User By Id
+DELETE http://localhost:3000/user/:userId
